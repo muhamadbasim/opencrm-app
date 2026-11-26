@@ -124,10 +124,18 @@ function AppLayout() {
 		if (storedAgent) {
 			const parsedAgent = parseStoredAgent(storedAgent)
 			if (parsedAgent) setAgent(parsedAgent)
+		} else if (localStorage.getItem('freeclosing_mode') === 'local_first') {
+			setAgent({
+				id: 'owner',
+				name: 'Muhamad Basim',
+				email: 'muhamad@basim.id',
+				role: 'admin',
+			})
 		}
 
 		const token = localStorage.getItem('scalechat_token')
 		if (token) {
+			if (!appId) setAppId('freeclosing-local')
 			setLoading(false)
 			return
 		}

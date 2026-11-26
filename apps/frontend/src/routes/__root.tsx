@@ -23,11 +23,11 @@ export const Route = createRootRoute({
 				content: 'width=device-width, initial-scale=1',
 			},
 			{
-				title: 'OpenCRM - WhatsApp CRM Platform',
+				title: 'FreeClosing - WhatsApp Closing Co-pilot',
 			},
 			{
 				name: 'description',
-				content: 'OpenCRM - WhatsApp-first customer engagement platform',
+				content: 'FreeClosing - Asisten WhatsApp Closing Cepat untuk UMKM Indonesia, Bertenaga Claude Sonnet 5',
 			},
 			{
 				property: 'og:type',
@@ -35,15 +35,15 @@ export const Route = createRootRoute({
 			},
 			{
 				property: 'og:url',
-				content: 'https://app.opencrm.chat/',
+				content: 'https://freeclosing.basim.id/',
 			},
 			{
 				property: 'og:title',
-				content: 'OpenCRM - WhatsApp CRM Platform',
+				content: 'FreeClosing - WhatsApp Closing Co-pilot',
 			},
 			{
 				property: 'og:description',
-				content: 'WhatsApp-first customer engagement platform',
+				content: 'Asisten WhatsApp Closing Cepat untuk UMKM Indonesia, Bertenaga Claude Sonnet 5',
 			},
 		],
 		links: [],
